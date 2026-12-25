@@ -35,7 +35,7 @@ Compiling boreas
 -----------------
 
 If you have installed required libraries to a non-standard location, remember to
-set the `PKG_CONFIG_PATH` environment variable to the location of you pkg-config
+set the `PKG_CONFIG_PATH` environment variable to the location of your pkg-config
 files before configuring:
 
     export PKG_CONFIG_PATH=/your/location/lib/pkgconfig:$PKG_CONFIG_PATH
@@ -84,4 +84,4 @@ build commands with `scan-build`:
 The tool will provide a hint on how to launch a web browser with the results.
 
 It is recommended to do this analysis in a separate, empty build directory and
-to empty the build directory before `scan-build` call.
+to empty the build directory before the `scan-build` call.
